@@ -1,7 +1,4 @@
 prints/
 css-exemplos/
-public/home/*.jpg
-public/suite/*.jpg
-public/estruturas/*.jpg
-public/o-resort/*.jpg
+public/**/*.jpg
 public/social/*.svg
