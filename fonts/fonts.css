@@ -1,0 +1,33 @@
+/* PP Neue World — trial oficial Pangram Pangram (Free for Personal Use v2.0)
+   Uso: protótipo/pitch/portfólio. Site publicado/comercial exige licença web paga.
+   EULA em EULA-PangramPangram-FreeForPersonalUse-MAY2021.pdf (nesta pasta). */
+
+@font-face {
+  font-family: "PP Neue World";
+  src: url("./PPNeueWorld-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PP Neue World";
+  src: url("./PPNeueWorld-SemiCondensedUltrabold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cortes extras do trial, disponíveis se precisar:
+   PPNeueWorld-Thin.otf (100)
+   PPNeueWorld-ExtendedThin.otf (100, extended)
+   PPNeueWorld-SuperCondensedLight.otf (300, super condensed)
+   PPNeueWorld-CondensedRegular.otf (400, condensed)
+   PPNeueWorld-SemiExtendedBlack.otf (900, semi extended) */
+
+@font-face {
+  font-family: "PP Neue World Condensed";
+  src: url("PPNeueWorld-CondensedRegular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}

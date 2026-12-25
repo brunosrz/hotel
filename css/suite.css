@@ -1,0 +1,30 @@
+/* Suite — contratos de css-exemplos/suite-pc.css:
+   interior 428.67x240 gap25, facilidades Inria 16/19 gap 20/29,
+   check-in/out PP 44/51, Outras Acomodacoes PP 800 36/42 */
+.facilidades {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 29px;
+  margin: 30px 0;
+  font-size: 16px;
+  line-height: 19px;
+}
+.galeria {
+  gap: 25px;
+}
+.galeria img {
+  height: 240px;
+}
+.duo h3 {
+  font-size: 44px;
+  line-height: 51px;
+}
+.titulo-outras {
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 800;
+}
+.carrossel.suites .trilho {
+  gap: 34px;
+}

@@ -1,0 +1,782 @@
+/* Casa Grande Hotel — CSS geral
+   Valores extraidos dos dumps do Figma em css-exemplos/ (home/o-resort/suite/estruturas-pc.css):
+   fundo #F8F4EB, verde #1D2D1D, hero 610px, nav 513x60 top 40px rgba(0,0,0,.85) blur 4 radius 12,
+   titulos PP Neue World 60/70 peso 400, hero 44/51 peso 800, corpo Inria Serif 20/24,
+   cards Plus Jakarta Sans 14/150%. Margem lateral do frame: 114px em 1536px. */
+@import url("../fonts/fonts.css");
+@import url("https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Josefin+Sans:wght@400;500;600&family=Inter:wght@400&display=swap");
+
+:root {
+  --creme: #f8f4eb;
+  --verde: #1d2d1d;
+  --texto: #383838;
+  --suave: #676767;
+  --azul: #4c4ddc;
+  --margem: clamp(20px, 6.5vw, 100px);
+  --conteudo: 1336px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--creme);
+  color: var(--texto);
+  font-family: "Inria Serif", serif;
+  font-size: 20px;
+  line-height: 24px;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.wrap {
+  padding-left: var(--margem);
+  padding-right: var(--margem);
+}
+section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+h1,
+h2,
+h3 {
+  font-family: "PP Neue World", serif;
+  font-weight: 400;
+  color: var(--verde);
+}
+h2 {
+  font-size: clamp(38px, 3.9vw, 60px);
+  line-height: 1.17;
+}
+h3 {
+  font-size: clamp(28px, 2.6vw, 40px);
+  line-height: 1.15;
+}
+p {
+  margin-bottom: 16px;
+}
+.estrelas {
+  letter-spacing: 12px;
+  font-size: 20px;
+  line-height: 20px;
+  color: var(--verde);
+  margin-bottom: 6px;
+}
+.ornamento {
+  width: 181px;
+  height: 30px;
+  object-fit: contain;
+  object-position: left;
+  margin: 10px 0 16px;
+}
+.btn {
+  display: inline-block;
+  background: var(--verde);
+  color: var(--creme);
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 20px;
+  padding: 9px 14px;
+  border-radius: 6px;
+}
+.btn.claro {
+  background: var(--creme);
+  color: var(--verde);
+}
+
+/* nav: 513x60, top 40, centrada, como no Figma */
+.nav {
+  position: fixed;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 5px 30px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  color: #fff;
+  white-space: nowrap;
+}
+.nav .logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.nav a:hover {
+  opacity: 0.8;
+}
+
+/* hero 610px com gradiente azul do Figma */
+.hero {
+  position: relative;
+  height: 610px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero .fundo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  top: auto;
+  height: 392px;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 52, 101, 0.72) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+.hero .wrap {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 64px;
+  width: 100%;
+}
+.hero h1 {
+  font-size: clamp(34px, 2.9vw, 44px);
+  line-height: 51px;
+  font-weight: 800;
+  color: #fff;
+  max-width: 700px;
+}
+.hero.centrado {
+  align-items: center;
+  justify-content: center;
+}
+.hero.centrado .wrap {
+  text-align: center;
+  padding-bottom: 0;
+}
+.hero.centrado h1 {
+  font-size: clamp(48px, 5vw, 76px);
+  font-weight: 800;
+  margin: 0 auto;
+}
+
+/* duo texto + imagem */
+.duo {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.duo > div {
+  flex: 1;
+  min-width: 0;
+}
+.duo > .midia-sobreposta {
+  flex: none;
+}
+.duo .midia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* carrossel de cards (suites e estrutura da home) */
+.carrossel {
+  position: relative;
+  margin-top: 20px;
+}
+.carrossel .trilho {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+.carrossel .trilho::-webkit-scrollbar {
+  display: none;
+}
+.carrossel .card {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+}
+.carrossel .seta {
+  position: absolute;
+  top: 38%;
+  z-index: 3;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 44px;
+  line-height: 1;
+  color: var(--verde);
+  padding: 6px;
+}
+.carrossel .seta.esq {
+  left: -52px;
+}
+.carrossel .seta.dir {
+  right: -52px;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.card .corpo {
+  padding: 6px 8px;
+}
+.card h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+.card p {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 150%;
+  color: var(--suave);
+  margin-bottom: 6px;
+}
+.card .preco {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--azul);
+}
+.card .preco small {
+  color: var(--suave);
+  font-weight: 400;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+.galeria img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* footer igual ao print: logo esquerda, contato centro, sociais direita, faixa creme embaixo */
+footer {
+  background: var(--verde);
+  color: var(--creme);
+}
+footer .cols {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 30px var(--margem);
+}
+footer .logo img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+footer ul {
+  list-style: none;
+  font-size: 19px;
+  line-height: 1.9;
+}
+footer .sociais {
+  display: grid;
+  grid-template-columns: repeat(2, 44px);
+  gap: 14px;
+  justify-content: end;
+}
+footer .sociais a {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--creme);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 15px;
+}
+footer .base {
+  background: var(--creme);
+  color: var(--texto);
+  text-align: center;
+  padding: 16px;
+  font-size: 15px;
+  letter-spacing: 0.4px;
+}
+
+.whats-flutua {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 60;
+  background: #22b358;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 15px;
+  padding: 15px 26px;
+  border-radius: 100px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+@media (max-width: 1024px) {
+  .carrossel .card {
+    flex-basis: 240px;
+  }
+  .duo {
+    gap: 40px;
+  }
+}
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+  }
+  .nav {
+    gap: 16px;
+    padding: 5px 16px;
+    font-size: 13px;
+    max-width: 94vw;
+    overflow-x: auto;
+  }
+  .hero {
+    height: 440px;
+  }
+  .duo {
+    grid-template-columns: 1fr;
+  }
+  .carrossel .card {
+    flex-basis: 240px;
+  }
+  .carrossel .seta {
+    display: none;
+  }
+  .galeria {
+    grid-template-columns: 440px 1fr;
+  }
+  footer .cols {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  footer .logo img {
+    margin: 0 auto;
+  }
+  footer .sociais {
+    justify-content: center;
+  }
+}
+
+/* proporcoes do Figma: coluna de imagem 440px, texto ocupa o resto */
+
+.midia-sobreposta {
+  position: relative;
+  width: 440px;
+  height: 452px;
+  flex: none;
+}
+.midia-sobreposta .principal {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 336px;
+  height: 412px;
+  object-fit: cover;
+  border-radius: 8px;
+  z-index: 2;
+}
+.midia-sobreposta .atras {
+  position: absolute;
+  left: 104px;
+  top: 40px;
+  width: 336px;
+  height: 412px;
+  object-fit: cover;
+  border-radius: 8px;
+  z-index: 1;
+}
+@media (max-width: 860px) {
+  .duo {
+    flex-direction: column;
+  }
+  .midia-sobreposta {
+    transform: scale(0.78);
+    transform-origin: top left;
+  }
+}
+
+/* contratos dos dumps css-exemplos/*-pc.css */
+.midia-sobreposta.alta {
+  height: 519px;
+}
+.midia-sobreposta.alta .principal,
+.midia-sobreposta.alta .atras {
+  height: 479px;
+}
+.midia-sobreposta.baixa {
+  height: 420px;
+}
+.midia-sobreposta.baixa .principal,
+.midia-sobreposta.baixa .atras {
+  height: 360px;
+}
+footer .logo img {
+  width: 160px;
+  height: 160px;
+}
+
+/* ===== Tablet — frame 864px dos dumps *-tablet.css: conteudo 744, margem 60 ===== */
+@media (max-width: 1024px) {
+  :root {
+    --margem: 60px;
+  }
+  h2 {
+    font-size: 40px;
+    line-height: 46px;
+  }
+  .hero h1 {
+    font-size: 42px;
+    line-height: 51px;
+  }
+  .duo {
+    flex-direction: column;
+  }
+  .midia-sobreposta {
+    margin: 0 auto;
+  }
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+  footer .cols {
+    grid-template-columns: 1fr 1fr;
+  }
+  .carrossel .seta.esq {
+    left: -14px;
+  }
+  .carrossel .seta.dir {
+    right: -14px;
+  }
+}
+
+/* ===== Mobile — frame 375px dos dumps *-mobile.css: conteudo 315, margem 30 ===== */
+@media (max-width: 640px) {
+  :root {
+    --margem: 30px;
+  }
+  body {
+    font-size: 18px;
+    line-height: 22px;
+  }
+  h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+  h3 {
+    font-size: 28px;
+  }
+  .hero {
+    height: 480px;
+  }
+  .hero h1 {
+    font-size: 32px;
+    line-height: 39px;
+  }
+  .hero.centrado h1 {
+    font-size: 44px;
+  }
+  .nav {
+    gap: 14px;
+    padding: 5px 14px;
+    font-size: 13px;
+    top: 20px;
+    max-width: 94vw;
+    overflow-x: auto;
+  }
+  .nav .logo img {
+    width: 36px;
+    height: 36px;
+  }
+  section {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  .midia-sobreposta {
+    transform: scale(0.72);
+    transform-origin: top left;
+    margin-bottom: -120px;
+  }
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+  .galeria img {
+    height: 260px;
+  }
+  footer .cols {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 30px var(--margem);
+  }
+  footer .logo img {
+    margin: 0 auto;
+  }
+  footer .sociais {
+    justify-content: center;
+  }
+  .carrossel .seta {
+    display: none;
+  }
+}
+
+/* ===== Banner eventos + footer: contratos literais do dump ===== */
+.hero.centrado {
+  height: 379px !important;
+}
+.hero.centrado h1 {
+  width: 392px;
+  max-width: 90vw;
+  margin: 0 auto;
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 400;
+  text-align: center;
+}
+.hero.centrado .btn.claro {
+  width: 142px;
+  height: 33px;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+footer .cols {
+  display: flex;
+  align-items: center;
+  gap: 260px;
+  padding: 30px 150px;
+  min-height: 220px;
+}
+footer .logo img {
+  width: 160px;
+  height: 160px;
+  filter: brightness(0) invert(1);
+}
+footer ul {
+  width: 440px;
+  font-size: 22px;
+  line-height: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+footer .sociais {
+  grid-template-columns: repeat(2, 42px);
+  gap: 20px 19.78px;
+  margin-left: auto;
+}
+footer .sociais a {
+  width: 42px;
+  height: 42px;
+  border: 0;
+}
+footer .base {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  line-height: 26px;
+  color: var(--verde);
+  padding: 0 16px;
+}
+@media (max-width: 1400px) {
+  footer .cols {
+    gap: 80px;
+    padding: 30px 60px;
+  }
+}
+@media (max-width: 1024px) {
+  footer .cols {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  footer ul {
+    width: auto;
+  }
+}
+@media (max-width: 640px) {
+  .hero.centrado h1 {
+    font-size: 40px;
+    line-height: 42px;
+  }
+  footer .cols {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+  footer .sociais {
+    margin: 0 auto;
+  }
+  footer .base {
+    font-size: 16px;
+  }
+}
+footer .logo img {
+  filter: none;
+  mix-blend-mode: screen;
+}
+footer .sociais img {
+  display: block;
+}
+footer .logo img {
+  mix-blend-mode: normal;
+}
+
+/* banner eventos: escurecido preto 20%, sem gradiente azul do hero */
+.hero.centrado::after {
+  background: rgba(0, 0, 0, 0.2);
+}
+.hero.centrado h1 {
+  font-family: "PP Neue World Condensed", "PP Neue World", serif;
+  width: 392px;
+  height: 110px;
+}
+.hero.centrado h1 {
+  width: auto;
+  max-width: 92vw;
+  height: auto;
+  text-wrap: balance;
+}
+.hero.centrado h1 {
+  text-wrap: normal;
+}
+footer ul,
+footer .base {
+  font-family: "Inria Serif", serif;
+}
+/* spacing do frame: secoes 16/20/30px em cima e embaixo, nada alem */
+section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.whats-flutua {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+/* o-resort: mesmo formato dos restaurantes, 440x524, imagens 336x464 */
+.midia-sobreposta.resort {
+  width: 440px;
+  height: 524px;
+}
+.midia-sobreposta.resort img {
+  width: 336px;
+  height: 464px;
+}
+.midia-sobreposta.resort .atras {
+  left: 104px;
+  top: 0;
+}
+.midia-sobreposta.resort .principal {
+  left: 0;
+  top: 60px;
+}
+
+/* ===== Auditoria dumps PC: hero interno != banner eventos =====
+   o-resort/suite/estruturas-pc: hero 1536x610 com gradiente azul (retangulo 392px).
+   O banner de eventos (home, 379px, preto 20%) vale so para #eventos. */
+.hero.centrado {
+  height: 610px !important;
+}
+.hero.centrado::after {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 52, 101, 0.72) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+.hero.centrado h1 {
+  font-family: "PP Neue World", serif;
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 400;
+  width: auto;
+  height: auto;
+}
+#eventos {
+  height: 379px !important;
+}
+#eventos::after {
+  top: 0;
+  height: auto;
+  background: rgba(0, 0, 0, 0.2);
+}
+#eventos h1 {
+  font-family: "PP Neue World Condensed", "PP Neue World", serif;
+  font-size: 60px;
+  line-height: 60px;
+  font-weight: 400;
+}
+@media (max-width: 640px) {
+  .hero.centrado {
+    height: 480px !important;
+  }
+  .hero.centrado h1 {
+    font-size: 44px;
+    line-height: 51px;
+  }
+  #eventos h1 {
+    font-size: 40px;
+    line-height: 42px;
+  }
+}
+
+/* proporcoes do Figma, nao larguras absolutas: conteudo fluido ate 1336 */
+.wrap {
+  max-width: calc(var(--conteudo) + 2 * var(--margem));
+  margin: 0 auto;
+  width: 100%;
+}
+.duo > .midia-sobreposta {
+  flex: 0 1 440px;
+  min-width: 280px;
+}
+@media (max-width: 1024px) {
+  .duo > .midia-sobreposta {
+    flex: none;
+  }
+}

@@ -1,0 +1,3791 @@
+/* Hotel - Home */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: relative;
+width: 1536px;
+height: 4997px;
+overflow-y: scroll;
+
+background: #F8F4EB;
+
+
+/* Parte 1 - Home */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1536px;
+height: 1911px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+width: 1536px;
+height: 610px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18208 */
+
+width: 1536px;
+height: 610px;
+
+background: url(home01.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 30px;
+gap: 30px;
+
+position: absolute;
+width: 513px;
+height: 60px;
+left: calc(50% - 513px/2 + 0.5px);
+top: 40px;
+
+background: rgba(0, 0, 0, 0.85);
+backdrop-filter: blur(4px);
+/* Observação: filtro de pano de fundo tem suporte de navegação mínimo */
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 18209 */
+
+width: 50px;
+height: 50px;
+
+background: url(Rectangle 34.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Home */
+
+width: 51px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #F8EBD8;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* O Resort */
+
+width: 75px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #EEEEEE;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Estruturas */
+
+width: 88px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #EEEEEE;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Eventos */
+
+width: 69px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #EEEEEE;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Group 18187 */
+
+position: absolute;
+width: 1536px;
+height: 392px;
+left: 0px;
+top: 218px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 1536px;
+height: 392px;
+left: 0px;
+top: 218px;
+
+background: linear-gradient(0deg, rgba(0, 52, 101, 0.72) 0%, rgba(0, 0, 0, 0) 100%);
+
+
+/* Descubra o Extraordinário Conforto em Nossas Suítes */
+
+position: absolute;
+width: 697.2px;
+height: 102px;
+left: 114.97px;
+top: 443px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 44px;
+line-height: 51px;
+
+color: #FFFFFF;
+
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 30px 100px;
+gap: 40px;
+
+width: 1536px;
+height: 480px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 856px;
+height: 390px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 264px;
+height: 124px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 148px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 2 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 3 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 4 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 5 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Nosso Resort */
+
+width: 264px;
+height: 54px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 70px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Grupo-273 1 */
+
+width: 181px;
+height: 30px;
+
+background: url(Grupo-273.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* A perfeita combinação de excelente infraestrutura, localização privilegiada, atendimento personalizado e rica gastronomia. */
+
+width: 686px;
+height: 48px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Com uma arquitetura histórica, que abraça tendências e estilos de vida modernos, somos o destino ideal para quem busca por experiências inesquecíveis. */
+
+width: 686px;
+height: 72px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Localizado em um dos principais cartões postais do Guarujá, na Praia da Enseada, o Casa Grande Hotel Resort & Spa oferece tudo isso, e muito mais. */
+
+width: 686px;
+height: 48px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 67 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 9px 14px;
+gap: 8px;
+
+width: 142px;
+height: 34px;
+
+background: #1D2D1D;
+border-radius: 6px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Cardapio-Descrição01 */
+
+width: 114px;
+height: 16px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 20px;
+/* ou 91% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18197 */
+
+width: 440px;
+height: 420px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 18207 */
+
+position: absolute;
+width: 336px;
+height: 360px;
+left: 104px;
+top: 0px;
+
+background: url(Rectangle 29.jpg);
+
+
+/* Frame 18206 */
+
+position: absolute;
+width: 336px;
+height: 360px;
+left: 0px;
+top: 60px;
+
+background: url(Rectangle 28.jpg);
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 100px;
+gap: 20px;
+isolation: isolate;
+
+width: 1536px;
+height: 430px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Conheça Nossas Suítes */
+
+width: 394px;
+height: 42px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 36px;
+line-height: 42px;
+/* idêntico à altura da caixa */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18184 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-start;
+padding: 0px;
+gap: 34px;
+
+width: 1336px;
+height: 328px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(STANDARD-2-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Standard */
+
+width: 64px;
+height: 21px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Acomodações charmosas, com varandas privativas e jardins. Os quartos Standard estão localizados próximos à área de lazer, lobby e recepção, com vista lateral para... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(PREMIUM_SUPERIOR-7-2048x1280.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Premium */
+
+width: 61px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Acomodações charmosas, com varandas privativas e jardins. Os quartos Standard estão localizados próximos à área de lazer, lobby e recepção, com vista lateral para... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(LUXO-VARANDA.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Luxo */
+
+width: 33px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Um refúgio para quem busca por tranquilidade, as acomodações Luxo Varanda possuem varandas privativas voltadas para nosso jardim interno. Os quartos podem ser conjugados... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(getty-images-5joXh5AC8U4-unsplash.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Master */
+
+width: 48px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Tudo na categoria Master reflete a maneira de bem receber do Casa Grande Hotel: atmosfera de casa, ambientes amplos, mobiliário aconchegante e varanda privativa... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(5.jpg);
+border-radius: 12px 12px 0px 0px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Chalé */
+
+width: 40px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Perfeito para momentos em família ou entre amigos. Nossos chalés possuem três quartos e uma sala com dois ambientes integrados: estar com TV e jantar com mesa e cadeiras... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group 18219 */
+
+position: absolute;
+width: 1432px;
+height: 53px;
+left: 54px;
+top: 218px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Frame 18196 */
+
+position: absolute;
+width: 26px;
+height: 46px;
+left: 54px;
+top: 225px;
+
+
+
+/* Vector 4 */
+
+position: absolute;
+width: 21px;
+height: 42px;
+left: 3px;
+top: 2px;
+
+border: 4px solid #000000;
+
+
+/* Frame 18197 */
+
+position: absolute;
+width: 26px;
+height: 46px;
+left: 1460px;
+top: 218px;
+
+transform: rotate(-180deg);
+
+
+/* Vector 4 */
+
+position: absolute;
+width: 21px;
+height: 42px;
+left: 2px;
+top: 2px;
+
+border: 4px solid #000000;
+transform: rotate(-180deg);
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 100px;
+gap: 20px;
+isolation: isolate;
+
+width: 1536px;
+height: 391px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Conheça a Nossa Estrutura */
+
+width: 477px;
+height: 42px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 36px;
+line-height: 42px;
+/* idêntico à altura da caixa */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18184 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 1336px;
+height: 289px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 289px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: url(VIVA-ENJOY-8-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 129px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Experiências Outdoor */
+
+width: 149px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Aproveite para conhecer a ilha de Santo Amaro – A terceira maior do litoral paulista e onde está localizado o município do Guarujá, com 27 belas... Veja Mais! */
+
+width: 224px;
+height: 90px;
+
+/* Body/Small/Medium */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 150%;
+/* ou 18px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 289px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: url(CASA-GRANDE-BEACH-CLUB-2022-35-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 129px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Casa Grande Beach Club */
+
+width: 168px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Nossa estrutura possui uma ampla área de 800m², com charmosos lounges, espaços para relaxamento, excelente atendimento e atrações ao vivo... Veja Mais! */
+
+width: 224px;
+height: 90px;
+
+/* Body/Small/Medium */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 150%;
+/* ou 18px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 289px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: url(PISCINA-2021-49.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 129px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Piscinas */
+
+width: 56px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Aprecie um dos cenários mais icônicos do Casa Grande Hotel: a nossa piscina principal, localizada a poucos metros da Praia da Enseada... Veja Mais! */
+
+width: 224px;
+height: 90px;
+
+/* Body/Small/Medium */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 150%;
+/* ou 18px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 289px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: url(CASA-DA-CRIANCA.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 129px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Casa da Criança */
+
+width: 110px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Imagine um lugar mágico e seguro para as crianças brincarem enquanto você tira um tempo para relaxar. Esse lugar chama-se Casa da Criança... Veja Mais! */
+
+width: 224px;
+height: 90px;
+
+/* Body/Small/Medium */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 150%;
+/* ou 18px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+margin: 0 auto;
+width: 240px;
+height: 289px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: url(QUADRA-TENIS.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 129px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Salão de Jogos */
+
+width: 101px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* O melhor do entretenimento indoor para adultos e crianças. O nosso amplo Salão de Jogos é equipado com mesas de ping-pong, mesas de sinuca, ... Veja Mais! */
+
+width: 224px;
+height: 90px;
+
+/* Body/Small/Medium */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 150%;
+/* ou 18px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 18220 */
+
+position: absolute;
+width: 1432px;
+height: 52px;
+left: calc(50% - 1432px/2);
+top: 217px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Frame 18196 */
+
+position: absolute;
+width: 26px;
+height: 46px;
+left: 52px;
+top: 223px;
+
+
+
+/* Vector 4 */
+
+position: absolute;
+width: 21px;
+height: 42px;
+left: 3px;
+top: 2px;
+
+border: 4px solid #000000;
+
+
+/* Frame 18197 */
+
+position: absolute;
+width: 26px;
+height: 46px;
+left: 1458px;
+top: 217px;
+
+transform: rotate(-180deg);
+
+
+/* Vector 4 */
+
+position: absolute;
+width: 21px;
+height: 42px;
+left: 2px;
+top: 2px;
+
+border: 4px solid #000000;
+transform: rotate(-180deg);
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1536px;
+height: 1109px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 100px;
+gap: 36px;
+
+width: 1536px;
+height: 484px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18197 */
+
+width: 440px;
+height: 452px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rounded rectangle */
+
+position: absolute;
+width: 336px;
+height: 412px;
+left: 104px;
+top: 40px;
+
+background: url(FOTOS-SUSHI-2023-4-scaled.jpg);
+border-radius: 8px;
+
+
+/* Rounded rectangle */
+
+position: absolute;
+width: 336px;
+height: 412px;
+left: 0px;
+top: 0px;
+
+background: url(Risoto-de-Frutos-do-Mar-2-scaled.jpg);
+mix-blend-mode: normal;
+border-radius: 8px;
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 452px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 124px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 148px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 2 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 3 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 4 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 5 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Gastronomia mundial à sua Mesa */
+
+width: 689px;
+height: 54px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 70px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Grupo-273 1 */
+
+width: 181px;
+height: 30px;
+
+background: url(Grupo-273.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Versatilidade culinária, receitas tradicionais e contemporâneas, técnicas de cozimento especiais e o impecável serviço 5 estrelas: conheça o circuito gastronômico do Casa Grande Hotel. */
+
+width: 860px;
+height: 72px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* As nossas cozinhas reverenciam culturas e ingredientes de diversas partes do mundo para proporcionar experiências singulares. */
+
+width: 860px;
+height: 48px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Com seis restaurantes à sua disposição, a cada dia é possível experimentar sabores distintos, que vão dos clássicos temperos brasileiros às particularidades contemporâneas da culinária tailandesa. Em todos os casos, você vai se surpreender com o elevado nível de nossa gastronomia. */
+
+width: 860px;
+height: 96px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Os nossos bares e restaurantes são abertos ao público. Escolha por onde começar e bom apetite */
+
+width: 860px;
+height: 48px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 1536px;
+height: 625px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 173.5px 0px;
+gap: 10px;
+
+width: 1536px;
+height: 46px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Thai Restaurante */
+
+width: 178px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line 1 */
+
+width: 26px;
+height: 0px;
+
+border: 1px solid #000000;
+transform: rotate(90deg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vila Rica */
+
+width: 90px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #676767;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line 2 */
+
+width: 26px;
+height: 0px;
+
+border: 1px solid #000000;
+transform: rotate(90deg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Sushi Bar */
+
+width: 97px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #676767;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Line 3 */
+
+width: 26px;
+height: 0px;
+
+border: 1px solid #000000;
+transform: rotate(90deg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Atlântico Frutos do Mar */
+
+width: 243px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #676767;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* Line 4 */
+
+width: 26px;
+height: 0px;
+
+border: 1px solid #000000;
+transform: rotate(90deg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* Colonial Café */
+
+width: 134px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #676767;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 8;
+flex-grow: 0;
+
+
+/* Line 5 */
+
+width: 26px;
+height: 0px;
+
+border: 1px solid #000000;
+transform: rotate(90deg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 9;
+flex-grow: 0;
+
+
+/* Casa Grande I e II */
+
+width: 177px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 35px;
+
+color: #676767;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 10;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 30px 100px;
+gap: 36px;
+
+width: 1536px;
+height: 579px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 860px;
+height: 519px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 860px;
+height: 124px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 148px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 2 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 3 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 4 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 5 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Thai Restaurante */
+
+width: 390px;
+height: 54px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 70px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Grupo-273 1 */
+
+width: 181px;
+height: 30px;
+
+background: url(Grupo-273.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 860px;
+height: 296px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Experimente a fascinante gastronomia do Thai Restaurante para nunca mais se esquecer. No ambiente sofisticado à beira-mar, você desfruta do melhor da culinária tailandesa em pratos que entregam sabores picantes, exóticos e marcantes. */
+
+width: 690px;
+height: 88px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Uma seleção imperdível de Thai Tapas abre a experiência gastronômica, seguida por elaborados pratos, como o PhadThai, o Sauté de Camarões com Manga e Curry e as Lulas com Salsão e Molho de Ostras. Drinques originais, como o Red Lotus e o Lychee Martini, harmonizam perfeitamente com os ousados sabores. */
+
+width: 690px;
+height: 88px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Premiado por sete vezes consecutivas com o certificado de excelência da Trip Adivisor e reconhecido pela Veja Comer & Beber como o melhor restaurante oriental da baixada santista, o Thai Restaurante certamente terá um lugar especial na sua memória. */
+
+width: 690px;
+height: 88px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 11px;
+
+width: 860px;
+height: 71px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Horários */
+
+width: 120px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quinta a domingo, das 19h às 00h */
+
+width: 690px;
+height: 24px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+/* idêntico à altura da caixa */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 18197 */
+
+width: 440px;
+height: 519px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 29 */
+
+position: absolute;
+width: 336px;
+height: 479px;
+left: 104px;
+top: 0px;
+
+background: url(THAI-2022-96-scaled-e1692805417253.jpg);
+border-radius: 8px;
+
+
+/* Rectangle 28 */
+
+position: absolute;
+width: 336px;
+height: 479px;
+left: 0px;
+top: 40px;
+
+background: url(ATLANTICO-2018-8-scaled.jpg);
+mix-blend-mode: normal;
+border-radius: 8px;
+
+
+/* Parte 2 - Home */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1536px;
+height: 1699px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 42px 100px;
+gap: 32px;
+
+width: 1536px;
+height: 650px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Experiências gastronômicas */
+
+width: 1336px;
+height: 54px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 50px;
+line-height: 58px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18191 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 68px;
+
+width: 1336px;
+height: 480px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+width: 400px;
+height: 480px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 31 */
+
+width: 400px;
+height: 480px;
+
+background: url(428703476_861384112700619_2769473651301671094_n.jpg);
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 15px 34px;
+gap: 10px;
+
+position: absolute;
+width: 271px;
+height: 66px;
+left: calc(50% - 271px/2 + 0.5px);
+top: 390px;
+
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Café da Manhã */
+
+width: 203px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18191 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+width: 400px;
+height: 480px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 32 */
+
+width: 400px;
+height: 480px;
+
+background: url(Frozen-Daiquiri-2017-scaled.jpg);
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 15px 19px;
+gap: 10px;
+
+position: absolute;
+width: 265px;
+height: 66px;
+left: calc(50% - 265px/2 + 0.5px);
+top: 390px;
+
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Drinks e Bebidas */
+
+width: 227px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18221 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px 20px;
+gap: 10px;
+isolation: isolate;
+
+width: 400px;
+height: 480px;
+
+background: url(FEIJOADA-ATLANTICO-2017.jpg);
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 15px 19px;
+gap: 10px;
+
+position: absolute;
+width: 265px;
+height: 66px;
+left: calc(50% - 265px/2 + 0.5px);
+bottom: 24px;
+
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Drinks e Bebidas */
+
+width: 227px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18191 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 30px 100px;
+gap: 26px;
+
+width: 1536px;
+height: 670px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18196 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 1336px;
+height: 190px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Siga-nos no Instagram */
+
+width: 463px;
+height: 70px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 70px;
+/* idêntico à altura da caixa */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 456px;
+height: 100px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 34 */
+
+width: 100px;
+height: 100px;
+
+background: url(cgh_avatar-150x150.jpg);
+border-radius: 100px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 336px;
+height: 54px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Casa Grande Hotel Resort & SPA */
+
+width: 336px;
+height: 20px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 91% */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* @casagrandehotel */
+
+width: 196px;
+height: 20px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 91% */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 18191 */
+
+width: 1336px;
+height: 330px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 310px;
+height: 330px;
+left: 0px;
+top: 0px;
+
+background: url(q (2).jpg);
+border-radius: 8px;
+
+
+/* Rectangle 35 */
+
+position: absolute;
+width: 310px;
+height: 330px;
+left: 342px;
+top: 0px;
+
+background: url(q (1).jpg);
+border-radius: 8px;
+
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 310px;
+height: 330px;
+left: 684px;
+top: 0px;
+
+background: url(q (3).jpg);
+border-radius: 8px;
+
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 310px;
+height: 330px;
+left: 1026px;
+top: 0px;
+
+background: url(q (4).jpg);
+border-radius: 8px;
+
+
+/* Frame 67 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 9px 14px;
+gap: 8px;
+
+width: 207px;
+height: 38px;
+
+background: #1D2D1D;
+border-radius: 6px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Cardapio-Descrição01 */
+
+width: 179px;
+height: 20px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 91% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18195 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 100px 487px;
+gap: 36px;
+
+width: 1536px;
+height: 379px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(TERRACO-DO-LOBBY-LOUNGE-1-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Faça seu evento no Casa Grande Hotel */
+
+width: 392px;
+height: 110px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 60px;
+/* ou 100% */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 67 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 9px 14px;
+gap: 8px;
+
+width: 142px;
+height: 33px;
+
+background: #F8F4EB;
+border-radius: 6px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Cardapio-Descrição01 */
+
+width: 114px;
+height: 15px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 20px;
+/* ou 91% */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Parte 3 - Home */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1536px;
+height: 278px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18192 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 30px 150px;
+gap: 260px;
+
+width: 1536px;
+height: 220px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 39 */
+
+width: 160px;
+height: 160px;
+
+background: url(logo-white-colonial.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 440px;
+height: 152px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* +55 13 3389.4000 */
+
+width: 440px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* hotel@casagrandehotel.com.br */
+
+width: 440px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Av. Miguel Stéfano, 1.001 */
+
+width: 440px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Enseada Guarujá/SP – CEP: 11440-530 */
+
+width: 440px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 1px;
+gap: 19.78px;
+
+width: 116px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group 18190 */
+
+width: 43.02px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: calc(50% - 42px/2 - 36px);
+top: 62.01px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42.02px;
+height: 42.01px;
+left: 2px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Group 18191 */
+
+width: 51.2px;
+height: 104px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 51.2px;
+height: 36px;
+left: 63.8px;
+top: 68px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: 68.8px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 16px 368px;
+gap: 130px;
+
+width: 1536px;
+height: 58px;
+
+background: #F8F4EB;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* CASA GRANDE HOTEL 2024 ® TODOS OS DIREITOS RESERVADOS */
+
+width: 630px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+text-align: center;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;

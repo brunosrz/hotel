@@ -1,0 +1,37 @@
+/* O Resort — contratos de css-exemplos/o-resort-pc.css: galeria 418x350 */
+.galeria img {
+  height: 350px;
+}
+
+/* Auditoria o-resort-pc.css: duo titulos 60/60, galeria 418x350 gap41,
+   secao verde pad 40px topo/0 baixo, footer pad 40px 150px, faixa branca */
+.duo h2 {
+  line-height: 60px;
+}
+.galeria {
+  gap: 41px;
+  margin-top: 40px;
+}
+section[style*="background: var(--verde)"] {
+  padding-top: 40px;
+  padding-bottom: 0;
+}
+footer .cols {
+  padding: 40px 150px;
+}
+footer .base {
+  background: #fff;
+}
+@media (max-width: 1400px) {
+  footer .cols {
+    padding: 40px 60px;
+  }
+  .galeria {
+    gap: 24px;
+  }
+}
+@media (max-width: 640px) {
+  footer .cols {
+    padding: 30px;
+  }
+}

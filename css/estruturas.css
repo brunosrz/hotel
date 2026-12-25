@@ -1,0 +1,216 @@
+/* Estruturas — contratos de css-exemplos/estruturas-pc.css:
+   texto 660px, fotos 624px (300 + 24 + 300), gap 52px */
+.estrutura {
+  margin-bottom: 20px;
+  gap: 52px;
+}
+.estrutura:last-child {
+  margin-bottom: 0;
+}
+.estrutura > div:first-child {
+  flex: none;
+}
+.estrutura:not(.invertida) > div:first-child {
+  width: 660px;
+}
+.estrutura.invertida > div:last-child {
+  width: 660px;
+  flex: none;
+}
+.fotos-duplas {
+  display: grid;
+  grid-template-columns: 300px 300px;
+  gap: 24px;
+  flex: none;
+}
+.fotos-duplas img {
+  width: 300px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+@media (max-width: 1400px) {
+  .estrutura:not(.invertida) > div:first-child,
+  .estrutura.invertida > div:last-child {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+}
+@media (max-width: 1100px) {
+  .fotos-duplas {
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .fotos-duplas img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .estrutura,
+  .estrutura.invertida {
+    flex-direction: column;
+  }
+  .estrutura.invertida {
+    flex-direction: column-reverse;
+  }
+  .fotos-duplas {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+  }
+  .fotos-duplas img {
+    width: 100%;
+  }
+}
+
+/* Auditoria estruturas-pc.css: corpo Inria 18/22, linhas pad 10px 0 gap50,
+   alturas das fotos por linha 356/334/340/362/270/270/296 */
+body {
+  font-size: 18px;
+  line-height: 22px;
+}
+.estrutura {
+  gap: 50px;
+  padding: 10px 0;
+}
+.estrutura:nth-of-type(1) .fotos-duplas img {
+  height: 356px;
+}
+.estrutura:nth-of-type(2) .fotos-duplas img {
+  height: 334px;
+}
+.estrutura:nth-of-type(3) .fotos-duplas img {
+  height: 340px;
+}
+.estrutura:nth-of-type(4) .fotos-duplas img {
+  height: 362px;
+}
+.estrutura:nth-of-type(5) .fotos-duplas img {
+  height: 270px;
+}
+.estrutura:nth-of-type(6) .fotos-duplas img {
+  height: 270px;
+}
+.estrutura:nth-of-type(7) .fotos-duplas img {
+  height: 296px;
+}
+@media (max-width: 1024px) {
+  .estrutura {
+    gap: 30px;
+  }
+}
+
+/* responsivo: texto flexivel, fotos carrossel com scroll (overflow-x do Figma) */
+.estrutura > div:first-child,
+.estrutura.invertida > div:last-child {
+  width: auto;
+  flex: 1;
+  min-width: 0;
+}
+.fotos-duplas {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  width: 624px;
+  max-width: 100%;
+  flex: none;
+  scrollbar-width: none;
+}
+.fotos-duplas::-webkit-scrollbar {
+  display: none;
+}
+.fotos-duplas img {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+}
+@media (max-width: 1100px) {
+  .estrutura,
+  .estrutura.invertida {
+    flex-direction: column;
+  }
+  .estrutura.invertida {
+    flex-direction: column-reverse;
+  }
+  .fotos-duplas {
+    width: 100%;
+  }
+}
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.lightbox[hidden] {
+  display: none;
+}
+.lightbox img {
+  max-width: 82vw;
+  max-height: 84vh;
+  border-radius: 8px;
+}
+.lightbox button {
+  background: var(--verde);
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 28px;
+  flex: none;
+}
+.lightbox .fechar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* fotos proporcionais: 300/624 do trilho, sem cortar */
+.fotos-duplas {
+  width: auto;
+  flex: 1 1 624px;
+  min-width: 0;
+}
+.fotos-duplas img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+}
+.estrutura > div:first-child,
+.estrutura.invertida > div:last-child {
+  flex: 1.06 1 0;
+}
+@media (max-width: 1100px) {
+  .fotos-duplas {
+    width: 100%;
+    flex: none;
+  }
+  .fotos-duplas img {
+    flex: 0 0 calc(50% - 12px);
+  }
+}
+
+/* coluna de imagens = grid 2 colunas, mesma largura, responsivo */
+.fotos-duplas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  overflow: visible;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+}
+.fotos-duplas img {
+  width: 100%;
+  min-width: 0;
+}
+/* gap proporcional: 24/624 = 3.85% da coluna */
+.fotos-duplas {
+  gap: 3.85%;
+}

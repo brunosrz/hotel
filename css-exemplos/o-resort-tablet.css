@@ -1,0 +1,1414 @@
+/* O Resort */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: relative;
+width: 864px;
+height: 4042px;
+
+background: #F8F4EB;
+
+
+/* Frame 18181 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+width: 864px;
+height: 610px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* home01 */
+
+width: 864px;
+height: 610px;
+
+background: url(Casas-Grande-Ground-31-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18180 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 30px;
+gap: 30px;
+
+position: absolute;
+width: 470px;
+height: 60px;
+left: calc(50% - 470px/2);
+top: 40px;
+
+background: rgba(0, 0, 0, 0.85);
+border-radius: 18px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 34 */
+
+width: 50px;
+height: 50px;
+
+background: url(0.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Home */
+
+width: 51px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Eventos */
+
+width: 69px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Sobre */
+
+width: 51px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contato */
+
+width: 69px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Group 18187 */
+
+position: absolute;
+width: 864px;
+height: 392px;
+left: 0px;
+top: 218px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 864px;
+height: 392px;
+left: 0px;
+top: 218px;
+
+background: linear-gradient(0deg, rgba(0, 52, 101, 0.72) 0%, rgba(0, 0, 0, 0) 100%);
+
+
+/* O Resort */
+
+position: absolute;
+width: 294px;
+height: 81px;
+left: calc(50% - 294px/2);
+bottom: 179px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 70px;
+line-height: 81px;
+display: flex;
+align-items: flex-end;
+
+color: #FFFFFF;
+
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 60px;
+gap: 16px;
+
+width: 864px;
+height: 394px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Descrição */
+
+width: 744px;
+height: 42px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 44px;
+line-height: 51px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Seja bem-vindo(a) ao Casa Grande Hotel Resort & Spa, um resort 5 estrelas localizado na Praia da Enseada, no Guarujá, a apenas 90 km da capital paulista. */
+
+width: 744px;
+height: 48px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Aqui, você encontra a perfeita combinação da arquitetura colonial brasileira com tendências modernas, onde a privacidade, a qualidade dos serviços e o conforto são indispensáveis. Para isso, temos ambientes cuidadosamente projetados para o bem-estar de toda a família, além da gastronomia sofisticada de nossos seis restaurantes e três bares com os principais rótulos de bebidas do mundo. */
+
+width: 744px;
+height: 120px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Nossa estrutura de lazer é completa, com piscinas climatizadas, beach club, minicampo de golfe, quadras de tênis, quadra poliesportiva, salão de jogos, fitness center, spa e casa da criança, além da beleza exuberante de nossos jardins tropicais. */
+
+width: 744px;
+height: 96px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18185 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 60px;
+gap: 20px;
+
+width: 864px;
+height: 680px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group 18189 */
+
+width: 744px;
+height: 300px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 29 */
+
+position: absolute;
+width: 518.6px;
+height: 260px;
+left: 285.4px;
+top: 0px;
+
+background: url(FOTOS-RAFAEL-2022-101-2048x1280.jpg);
+border-radius: 8px;
+
+
+/* Rectangle 28 */
+
+position: absolute;
+width: 518.6px;
+height: 260px;
+left: 60px;
+top: 40px;
+
+background: url(FOTOS-RAFAEL-2022-67-scaled.jpg);
+border-radius: 8px;
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 744px;
+height: 360px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 744px;
+height: 106px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 148px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 2 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 3 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 4 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 5 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Um ícone da arquitetura colonial brasileira */
+
+width: 744px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 36px;
+/* idêntico à altura da caixa ou 90% */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Grupo-273 1 */
+
+width: 181px;
+height: 30px;
+
+background: url(Grupo-273.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 744px;
+height: 238px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inaugurado em 12 de janeiro de 1972 e projetado por Adolpho Lindenberg, o Casa Grande Hotel tornou-se um ícone da arquitetura colonial brasileira e uma referência da hotelaria nacional, sendo o primeiro hotel cinco estrelas aprovado pela Embratur. */
+
+width: 744px;
+height: 57px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Com estilo único em todo o litoral paulista e serviços de alto padrão, não demorou para o Casa Grande Hotel se tornar palco de grandes eventos com personalidades globais. */
+
+width: 744px;
+height: 38px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Em 1994, os atuais proprietários adquirem o Hotel e passam a investir fortemente na ampliação dos espaços e na infraestrutura, imprimindo o seu modo de viver em cada detalhe do empreendimento. */
+
+width: 744px;
+height: 57px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Além da qualidade de nossas instalações, a excelência no atendimento e o perfil prestativo de cada colaborador garantem momentos singulares de lazer e descanso. */
+
+width: 744px;
+height: 38px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18196 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 20px 60px;
+gap: 20px;
+
+width: 864px;
+height: 648px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group 18189 */
+
+width: 744px;
+height: 300px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 29 */
+
+position: absolute;
+width: 518.6px;
+height: 260px;
+left: 285.4px;
+top: 20px;
+
+background: url(433009307_872392088266488_3856273303164464094_n.jpg);
+border-radius: 8px;
+
+
+/* Rectangle 28 */
+
+position: absolute;
+width: 518.6px;
+height: 260px;
+left: 60px;
+top: 60px;
+
+background: url(TERRACO-DO-BAR-DO-LOBBY-2-scaled.jpg);
+border-radius: 8px;
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 744px;
+height: 288px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 744px;
+height: 106px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 148px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 2 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 3 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 4 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 5 */
+
+width: 20px;
+height: 20px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* O destino perfeito para desfrutar o ano todo */
+
+width: 744px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 36px;
+/* idêntico à altura da caixa ou 90% */
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Grupo-273 1 */
+
+width: 181px;
+height: 30px;
+
+background: url(Grupo-273.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 744px;
+height: 166px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* A Praia da Enseada, localizada no Guarujá, a 90 km de São Paulo, atrai visitantes de todo o mundo por sua beleza natural, clima ameno e atrações imperdíveis.  */
+
+width: 744px;
+height: 38px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Aqui, você tem 5,6 km de areias brancas e as condições ideais para o banho de mar, com águas claras, limpas e com temperatura agradável o ano todo.   */
+
+width: 744px;
+height: 38px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Aproveite para apreciar as belezas da Mata Atlântica nas trilhas com vistas recompensadoras. Passeios náuticos e esportes aquáticos também são indicados para a região repleta de ilhas paradisíacas. Consulte na recepção. */
+
+width: 744px;
+height: 58px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 300;
+font-size: 18px;
+line-height: 19px;
+/* ou 106% */
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18197 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 30px 60px 0px;
+gap: 20px;
+
+width: 864px;
+height: 1368px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* O Resort */
+
+width: 173px;
+height: 46px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 60px;
+line-height: 60px;
+/* ou 100% */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18184 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: center;
+align-content: center;
+padding: 0px;
+gap: 24px;
+
+width: 744px;
+height: 1272px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image 1 */
+
+width: 360px;
+height: 300px;
+
+background: url(432962525_871847064987657_7560802849547290059_n.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 360px;
+height: 300px;
+
+background: url(432994815_872366568269040_1180831272541183973_n.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* image 4 */
+
+width: 360px;
+height: 300px;
+
+background: url(433009307_872392088266488_3856273303164464094_n.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* image 5 */
+
+width: 360px;
+height: 300px;
+
+background: url(AEREA-2021-1.png);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* image 6 */
+
+width: 360px;
+height: 300px;
+
+background: url(Casas-Grande-Ground-31-scaled.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* image 7 */
+
+width: 360px;
+height: 300px;
+
+background: url(FOTOS-RAFAEL-2022-40-2048x1280.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* image 8 */
+
+width: 360px;
+height: 300px;
+
+background: url(FOTOS-RAFAEL-2022-67-scaled.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* image 9 */
+
+width: 360px;
+height: 300px;
+
+background: url(TERRACO-DO-BAR-DO-LOBBY-2-scaled.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* Frame 18192 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 40px 100px;
+gap: 26px;
+
+width: 864px;
+height: 260px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 39 */
+
+width: 180px;
+height: 180px;
+
+background: url(logo-white-colonial.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 338px;
+height: 138px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* +55 13 3389.4000 */
+
+width: 154px;
+height: 24px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* hotel@casagrandehotel.com.br */
+
+width: 290px;
+height: 24px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Av. Miguel Stéfano, 1.001 */
+
+width: 221px;
+height: 24px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Enseada Guarujá/SP – CEP: 11440-530 */
+
+width: 338px;
+height: 24px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+/* idêntico à altura da caixa */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 1px;
+gap: 20px;
+
+width: 116.22px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group 18190 */
+
+width: 43.02px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: calc(50% - 42px/2 - 36.11px);
+top: 62.01px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42.02px;
+height: 42.01px;
+left: 2px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Group 18191 */
+
+width: 51.2px;
+height: 104px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 51.2px;
+height: 36px;
+left: 64.02px;
+top: 68px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: 69.02px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Frame 18198 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 28px 100px;
+gap: 131px;
+
+width: 864px;
+height: 82px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* CASA GRANDE HOTEL 2024 ® TODOS OS DIREITOS RESERVADOS */
+
+width: 626px;
+height: 26px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 26px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;

@@ -1,0 +1,2230 @@
+/* Hotel - Suite */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: relative;
+width: 375px;
+height: 2254px;
+
+background: #F8F4EB;
+
+
+/* Frame 18197 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+isolation: isolate;
+
+width: 375px;
+height: 570px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* home01 */
+
+width: 375px;
+height: 570px;
+
+background: url(STANDARD-2-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 18179 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 30px;
+gap: 150px;
+
+position: absolute;
+width: 300px;
+height: 80px;
+left: calc(50% - 300px/2 + 0.5px);
+top: 36px;
+
+background: rgba(0, 0, 0, 0.85);
+border-radius: 18px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 34 */
+
+width: 60px;
+height: 60px;
+
+background: url(0.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 30px;
+height: 28px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector 1 */
+
+width: 30px;
+height: 0px;
+
+border: 4px solid #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector 3 */
+
+width: 30px;
+height: 0px;
+
+border: 4px solid #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector 2 */
+
+width: 30px;
+height: 0px;
+
+border: 4px solid #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group 18187 */
+
+position: absolute;
+width: 375px;
+height: 392px;
+left: 0px;
+top: 178px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 375px;
+height: 392px;
+left: 0px;
+top: 178px;
+
+background: linear-gradient(0deg, rgba(0, 52, 101, 0.72) 0%, rgba(0, 0, 0, 0) 100%);
+
+
+/* Standard */
+
+position: absolute;
+width: 247.92px;
+height: 35px;
+left: calc(50% - 247.92px/2 + 8.33px);
+top: calc(50% - 35px/2 + 57.5px);
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 50px;
+line-height: 58px;
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: flex-end;
+
+color: #FFFFFF;
+
+
+
+/* Frame 18188 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 30px;
+gap: 10px;
+
+width: 375px;
+height: 200px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Descrição */
+
+width: 315px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Desfrute, sem pressa, das charmosas acomodações com varandas privativas e jardins. Para sua comodidade, os quartos da categoria Standard estão localizados próximos à área de lazer, lobby e recepção, com vista lateral para a cidade. */
+
+width: 315px;
+height: 114px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px 30px;
+gap: 20px;
+
+width: 375px;
+height: 102px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 147.5px;
+height: 102px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Check-in 15h */
+
+width: 147.5px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 28px;
+line-height: 32px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Early check-in mediante a disponibilidade. Consultar valores. */
+
+width: 147.5px;
+height: 68px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18189 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 147.5px;
+height: 102px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Check-Out 12h */
+
+width: 147.5px;
+height: 24px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 28px;
+line-height: 32px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Late check-out mediante a disponibilidade. Consultar valores. */
+
+width: 147.5px;
+height: 68px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18196 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 20px 30px;
+gap: 20px;
+
+width: 375px;
+height: 289px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Facilidades */
+
+width: 315px;
+height: 36px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 320px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 150px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Frame 18200 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 36px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18203 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon material-person-outline */
+
+position: absolute;
+width: 27.93px;
+height: 26.07px;
+left: calc(50% - 27.93px/2 - 0.04px);
+top: calc(50% - 26.07px/2 + 0.03px);
+
+background: #1D2D1D;
+
+
+/* Frame 18204 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Clip path group */
+
+position: absolute;
+width: 27.43px;
+height: 33.08px;
+left: calc(50% - 27.43px/2 - 0.28px);
+top: calc(50% - 33.08px/2 - 0.46px);
+
+
+
+/* clip-path */
+
+position: absolute;
+left: 11.11%;
+right: 12.68%;
+top: 0%;
+bottom: 2.71%;
+
+
+
+/* Retângulo 341 */
+
+position: absolute;
+left: 11.11%;
+right: 12.68%;
+top: 0%;
+bottom: 2.71%;
+
+background: #000000;
+
+
+/* Grupo 624 */
+
+position: absolute;
+left: 11.1%;
+right: 12.7%;
+top: 0%;
+bottom: 2.71%;
+
+
+
+/* Caminho 2272 */
+
+position: absolute;
+left: 11.1%;
+right: 12.7%;
+top: 0%;
+bottom: 2.71%;
+
+background: #1D2D1D;
+
+
+/* Frame 18205 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Clip path group */
+
+position: absolute;
+width: 35.35px;
+height: 25.39px;
+left: calc(50% - 35.35px/2 - 0.32px);
+top: calc(50% - 25.39px/2 - 0.05px);
+
+
+
+/* clip-path */
+
+position: absolute;
+left: 0%;
+right: 1.8%;
+top: 12.5%;
+bottom: 12.81%;
+
+
+
+/* Retângulo 348 */
+
+position: absolute;
+left: 0%;
+right: 1.8%;
+top: 12.5%;
+bottom: 12.81%;
+
+background: #000000;
+
+
+/* Grupo 656 */
+
+position: absolute;
+left: 0%;
+right: 1.79%;
+top: 12.49%;
+bottom: 12.78%;
+
+
+
+/* Caminho 2294 */
+
+position: absolute;
+left: 0%;
+right: 1.79%;
+top: 12.49%;
+bottom: 12.78%;
+
+background: #1D2D1D;
+
+
+/* Frame 18201 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+width: 106px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* 1-2 Pessoas */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Comporta 1 berço extra */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Cama Twin */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18196 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 150px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 36px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18204 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon feather-wifi */
+
+position: absolute;
+width: 26.07px;
+height: 14.64px;
+left: calc(50% - 26.07px/2 + 0.04px);
+top: calc(50% - 14.64px/2 + 0.32px);
+
+
+
+/* Caminho 226 */
+
+position: absolute;
+left: 26.14%;
+right: 25.67%;
+top: 48.79%;
+bottom: 41.33%;
+
+border: 3px solid #1D2D1D;
+
+
+/* Caminho 227 */
+
+position: absolute;
+left: 13.89%;
+right: 13.69%;
+top: 29.41%;
+bottom: 55.09%;
+
+border: 3px solid #1D2D1D;
+
+
+/* Caminho 228 */
+
+position: absolute;
+left: 38.22%;
+right: 37.99%;
+top: 68.18%;
+bottom: 27.53%;
+
+border: 3px solid #1D2D1D;
+
+
+/* Frame 18205 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Grupo 661 */
+
+position: absolute;
+width: 26.47px;
+height: 13.64px;
+left: calc(50% - 26.47px/2 + 0.23px);
+top: calc(50% - 13.64px/2 - 0.18px);
+
+
+
+/* Clip path group */
+
+position: absolute;
+left: 13.89%;
+right: 12.59%;
+top: 29.41%;
+bottom: 30.47%;
+
+
+
+/* clip-path */
+
+position: absolute;
+left: 13.89%;
+right: 12.59%;
+top: 29.41%;
+bottom: 30.47%;
+
+
+
+/* Retângulo 340 */
+
+position: absolute;
+left: 13.89%;
+right: 12.59%;
+top: 29.41%;
+bottom: 30.47%;
+
+background: #000000;
+
+
+/* Grupo 622 */
+
+position: absolute;
+left: 13.89%;
+right: 12.6%;
+top: 29.41%;
+bottom: 30.47%;
+
+
+
+/* Caminho 2269 */
+
+position: absolute;
+left: 17.82%;
+right: 16.61%;
+top: 40.46%;
+bottom: 41.45%;
+
+background: #1D2D1D;
+border: 0.5px solid #1D2D1D;
+
+
+/* Caminho 2270 */
+
+position: absolute;
+left: 84.88%;
+right: 12.6%;
+top: 29.41%;
+bottom: 30.47%;
+
+background: #1D2D1D;
+border: 0.5px solid #1D2D1D;
+
+
+/* Caminho 2271 */
+
+position: absolute;
+left: 13.89%;
+right: 83.75%;
+top: 29.46%;
+bottom: 30.51%;
+
+background: #1D2D1D;
+border: 0.5px solid #1D2D1D;
+
+
+/* Frame 18203 */
+
+width: 36px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Grupo 660 */
+
+position: absolute;
+width: 32.79px;
+height: 24.07px;
+left: calc(50% - 32.79px/2 + 0.39px);
+top: calc(50% - 24.07px/2 + 0.03px);
+
+
+
+/* Clip path group */
+
+position: absolute;
+left: 5.56%;
+right: 3.37%;
+top: 14.71%;
+bottom: 14.51%;
+
+
+
+/* clip-path */
+
+position: absolute;
+left: 5.56%;
+right: 3.37%;
+top: 14.71%;
+bottom: 14.51%;
+
+
+
+/* Retângulo 338 */
+
+position: absolute;
+left: 5.56%;
+right: 3.37%;
+top: 14.71%;
+bottom: 14.51%;
+
+background: #000000;
+
+
+/* Grupo 616 */
+
+position: absolute;
+left: 5.56%;
+right: 3.37%;
+top: 14.67%;
+bottom: 14.5%;
+
+
+
+/* Caminho 2266 */
+
+position: absolute;
+left: 5.56%;
+right: 3.37%;
+top: 14.67%;
+bottom: 24.44%;
+
+background: #1D2D1D;
+border: 0.5px solid #1D2D1D;
+
+
+/* Caminho 2267 */
+
+position: absolute;
+left: 24.82%;
+right: 22.64%;
+top: 78.41%;
+bottom: 14.5%;
+
+background: #1D2D1D;
+border: 0.5px solid #1D2D1D;
+
+
+/* Frame 18195 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+width: 106px;
+height: 142px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Wi-fi */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* 25 m² */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Smart TV 50" */
+
+width: 106px;
+height: 34px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18195 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 9px 14px;
+gap: 8px;
+
+width: 100px;
+height: 31px;
+
+background: #1D2D1D;
+border-radius: 6px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Cardapio-Descrição01 */
+
+width: 72px;
+height: 13px;
+
+font-family: 'Josefin Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 20px;
+/* ou 111% */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18194 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 30px;
+gap: 10px;
+
+width: 375px;
+height: 266px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Imagens do Interior */
+
+width: 315px;
+height: 46px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 46px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18185 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 315px;
+height: 210px;
+overflow-x: scroll;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 300px;
+height: 210px;
+
+background: url(STANDARD-9-scaled.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* image 4 */
+
+width: 300px;
+height: 210px;
+
+background: url(PREMIUM_SUPERIOR-2-1024x640.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* image 5 */
+
+width: 300px;
+height: 210px;
+
+background: url(STANDARD-22-scaled.jpg);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 18184 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 20px 30px;
+gap: 10px;
+
+width: 375px;
+height: 405px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Outras Acomodações */
+
+width: 315px;
+height: 22px;
+
+font-family: 'PP Neue World';
+font-style: normal;
+font-weight: 800;
+font-size: 25px;
+line-height: 29px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18186 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 335px;
+height: 333px;
+overflow-x: scroll;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 240px;
+height: 333px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 240px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(STANDARD-2-scaled.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 173px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Standard */
+
+width: 77px;
+height: 26px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 26px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Acomodações charmosas, com varandas privativas e jardins. Os quartos Standard estão localizados próximos à área de lazer, lobby e recepção, com vista lateral para... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 238px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(PREMIUM_SUPERIOR-7-2048x1280.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Premium */
+
+width: 61px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Acomodações charmosas, com varandas privativas e jardins. Os quartos Standard estão localizados próximos à área de lazer, lobby e recepção, com vista lateral para... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 238px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(LUXO-VARANDA.jpg);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Luxo */
+
+width: 33px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Um refúgio para quem busca por tranquilidade, as acomodações Luxo Varanda possuem varandas privativas voltadas para nosso jardim interno. Os quartos podem ser conjugados... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 238px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(getty-images-5joXh5AC8U4-unsplash.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Master */
+
+width: 48px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Tudo na categoria Master reflete a maneira de bem receber do Casa Grande Hotel: atmosfera de casa, ambientes amplos, mobiliário aconchegante e varanda privativa... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 240px;
+height: 328px;
+
+border-radius: 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* image 3 */
+
+width: 238px;
+height: 160px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(5.jpg);
+border-radius: 12px 12px 0px 0px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Information */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 6px 8px;
+gap: 6px;
+
+width: 240px;
+height: 168px;
+
+background: #FFFFFF;
+/* Shadow Card */
+box-shadow: 4px 4px 16px rgba(18, 18, 18, 0.06);
+border-radius: 0px 0px 12px 12px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Chalé */
+
+width: 40px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Perfeito para momentos em família ou entre amigos. Nossos chalés possuem três quartos e uma sala com dois ambientes integrados: estar com TV e jantar com mesa e cadeiras... Veja Mais! */
+
+width: 224px;
+height: 102px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 140%;
+/* ou 17px */
+
+color: #383838;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* R$ 200,00 /noite */
+
+width: 224px;
+height: 21px;
+
+/* Body/Medium/Bold */
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 150%;
+/* idêntico à altura da caixa ou 21px */
+
+color: #4C4DDC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18192 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 40px 30px;
+gap: 26px;
+
+width: 375px;
+height: 336px;
+
+background: #1D2D1D;
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 62px;
+
+width: 315px;
+height: 120px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 39 */
+
+width: 120px;
+height: 120px;
+
+background: url(logo-white-colonial.png);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 1px;
+gap: 20px;
+
+width: 116.22px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 18190 */
+
+width: 43.02px;
+height: 104.01px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: calc(50% - 42px/2 - 36.11px);
+top: 62.01px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42.02px;
+height: 42.01px;
+left: 2px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Group 18191 */
+
+width: 51.2px;
+height: 104px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Primary */
+
+position: absolute;
+width: 51.2px;
+height: 36px;
+left: 64.02px;
+top: 68px;
+
+background: #FFFFFF;
+
+
+/* Primary */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: 69.02px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* Frame 18190 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 315px;
+height: 110px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* +55 13 3389.4000 */
+
+width: 131px;
+height: 20px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 20px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* hotel@casagrandehotel.com.br */
+
+width: 247px;
+height: 20px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 20px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Av. Miguel Stéfano, 1.001 */
+
+width: 188px;
+height: 20px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 20px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Enseada Guarujá/SP – CEP: 11440-530 */
+
+width: 287px;
+height: 20px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 20px;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 18193 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 20px 30px;
+gap: 131px;
+
+width: 375px;
+height: 86px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 7;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* CASA GRANDE HOTEL 2024 ® TODOS OS DIREITOS RESERVADOS */
+
+width: 291px;
+height: 46px;
+
+font-family: 'Inria Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 19px;
+line-height: 23px;
+
+color: #1D2D1D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;

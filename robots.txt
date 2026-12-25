@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://casagrandehotelresort.com.br/sitemap.xml

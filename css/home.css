@@ -1,0 +1,184 @@
+/* Home — contratos de css-exemplos/home-pc.css:
+   experiencias 400x480, legenda 271x66, instagram 310x330, avatar 100x100 */
+.legenda {
+  background: #fff;
+  color: var(--verde);
+  font-family: "PP Neue World", serif;
+  font-size: 28px;
+  text-align: center;
+  width: 271px;
+  height: 66px;
+  line-height: 66px;
+  border-radius: 8px;
+  margin: -84px auto 0;
+  position: relative;
+}
+.galeria figure img {
+  width: 400px;
+  height: 480px;
+  object-fit: cover;
+}
+.insta-fotos {
+  display: grid;
+  grid-template-columns: repeat(4, 310px);
+  gap: 24px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.insta-fotos img {
+  width: 310px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+@media (max-width: 1400px) {
+  .insta-fotos {
+    grid-template-columns: repeat(2, 310px);
+  }
+}
+@media (max-width: 700px) {
+  .insta-fotos {
+    grid-template-columns: 310px;
+  }
+  .galeria figure img {
+    width: 100%;
+  }
+}
+
+/* tablet: experiencias 232x480, instagram 240x240 (home-tablet.css) */
+@media (max-width: 1024px) {
+  .galeria figure img {
+    width: 100%;
+    height: 480px;
+  }
+  .insta-fotos {
+    grid-template-columns: repeat(2, 240px);
+  }
+  .insta-fotos img {
+    width: 240px;
+    height: 240px;
+  }
+}
+/* mobile: experiencias 315x300 (home-mobile.css) */
+@media (max-width: 640px) {
+  .galeria figure img {
+    height: 300px;
+  }
+  .legenda {
+    width: 220px;
+    font-size: 22px;
+  }
+  .insta-fotos {
+    grid-template-columns: 240px;
+  }
+}
+
+/* seletores de restaurante: tabs que trocam o painel abaixo */
+.tabs-restaurantes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 30px 0;
+  font-family: "PP Neue World", serif;
+  font-size: 22px;
+  color: var(--suave);
+}
+.tabs-restaurantes .tab {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  padding: 4px 2px;
+}
+.tabs-restaurantes .tab.ativa {
+  color: var(--verde);
+}
+.tabs-restaurantes .tab:hover {
+  color: var(--verde);
+}
+.painel-restaurante {
+  display: none;
+}
+.painel-restaurante.ativa {
+  display: flex;
+}
+@media (max-width: 1024px) {
+  .painel-restaurante.ativa {
+    flex-direction: column;
+  }
+}
+
+/* instagram: PC 4 lado a lado; tablet/mobile carrossel */
+.insta-fotos a {
+  display: block;
+}
+@media (max-width: 1024px) {
+  .insta-fotos {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    justify-content: flex-start;
+    padding-bottom: 8px;
+  }
+  .insta-fotos::-webkit-scrollbar {
+    display: none;
+  }
+  .insta-fotos a {
+    flex: 0 0 240px;
+    scroll-snap-align: start;
+  }
+}
+
+/* ===== Auditoria home-pc.css ===== */
+/* Conheca Suites/Estrutura: PP Neue World 800 36/42 */
+.titulo-carrossel {
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 800;
+}
+/* trilho suites gap34 (1336 = 5x240 + 4x34); estrutura gap24 ja e o padrao */
+.carrossel.suites .trilho {
+  gap: 34px;
+}
+/* duo gastronomia/restaurantes gap36 */
+.painel-restaurante {
+  gap: 36px;
+}
+/* tabs: PP 30/35, frame pad 20px topo gap10 */
+.tabs-restaurantes {
+  font-size: 30px;
+  line-height: 35px;
+  gap: 10px;
+  margin: 20px 0 30px;
+}
+/* Experiencias: titulo 50/58, galeria 400x480 gap68, legenda 40/46 em 271x66 */
+.titulo-experiencias {
+  font-size: 50px;
+  line-height: 58px;
+}
+.galeria {
+  gap: 68px;
+  justify-content: center;
+  margin-top: 32px;
+}
+.legenda {
+  font-size: 40px;
+  line-height: 66px;
+}
+/* Instagram: fotos 310x330 gap32, nome/@ Josefin 22/20 */
+.insta-fotos {
+  gap: 32px;
+  margin-top: 26px;
+}
+@media (max-width: 1024px) {
+  .galeria {
+    gap: 24px;
+  }
+  .insta-fotos {
+    gap: 24px;
+  }
+}
